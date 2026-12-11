@@ -26,7 +26,7 @@ The application compares:
 Each sorting algorithm in `algorithms.py` sorts its own copy of the data and logs each step as an event like `("compare", i, j)` and `("swap", i, j)`. This log is played back in app.py, which updates the bars and counts. Since all of the algorithms are played back at the same rate, the race is always fair.
 
 ## Project Files
-| Name | Role |
+| Name | What it contains |
 |------|------|
 | app.py | The GUI: front-end, animations, controls, results table |
 | algorithms.py | The five sorting algorithms and input shapes |
