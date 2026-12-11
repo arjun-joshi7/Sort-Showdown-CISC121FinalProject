@@ -1,5 +1,5 @@
-# Sorting-Race-CISC121-FinalProject-customTkinter
-Sorting Algorithm Race Arena is an interactive Python app that tests the efficiency of five sorting algorithms by putting them head-to-head on the same set of inputs to keep it fair.
+# Sort-Showdown-CISC121-FinalProject-customTkinter
+**Sort Showdown** is an interactive Python app that tests the efficiency of five sorting algorithms by putting them head-to-head on the same set of inputs to keep it fair.
 
 The program uses visual bar animations to show the progress of each algorithm. The user can control the array size, animation rate, input pattern, and Quicksort Pivot Choice to see how different conditions change the winner.
 
@@ -25,7 +25,7 @@ The application compares:
 ## How it Works
 Each sorting algorithm in `algorithms.py` sorts its own copy of the data and logs each step as an event like `("compare", i, j)` and `("swap", i, j)`. This log is played back in app.py, which updates the bars and counts. Since all of the algorithms are played back at the same rate, the race is always fair.
 
-##Project Files
+## Project Files
 | Name | Role |
 |------|------|
 | app.py | The GUI: front-end, animations, controls, results table |
@@ -64,7 +64,7 @@ Things worth trying:
 ## Lessons Learned
 Through this project, I learned more about sorting algorithms and how their performance changes depending on the input type.
 
-I've also learned how to build a GUI in Python using both standard Tkinter and CustomTkinter. One of the more difficult parts was getting the animations to work for the sorting algorithms, while keeping all five running independently.
+I also gained experience building a clean, efficient Python GUI using both standard Tkinter and CustomTkinter. One of the more difficult parts was getting the animations to work for the sorting algorithms, while keeping all five running independently.
 
 I learned how to implement events to monitor changes and comparisons, to modify visual representations and show outcomes for each algorithm.
 
@@ -79,5 +79,7 @@ Some possible improvements for the future:
 ## Wins
 I am most proud of being able to run five algorithms simultaneously, side-by-side, while having a pleasing, modern GUI to display it
 
-Building a GUI in general was a weakness of mine. The photo editor assignment helped me learn customtkinter well enough to be able to implement a working front end for a much more complex project. I am also proud of the number of customization options, especially input patterns and Quicksort Pivot selection, as they really put me out of my comfort zone. 
+Building a GUI in general was a weakness of mine. The photo editor assignment helped me learn customtkinter well enough to be able to implement a working front end for a much more complex project.
+
+I am also proud of the number of customization options, especially input patterns and Quicksort Pivot selection, as they really put me out of my comfort zone. 
 
