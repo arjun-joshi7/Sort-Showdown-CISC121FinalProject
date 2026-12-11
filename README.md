@@ -1,5 +1,5 @@
 # Sorting-Race-CISC121-FinalProject-customTkinter
-Sorting Algorithm Race Arena is an interactive Python app that tests the efficiency of five sorting algorithms by putting them heada to head on the same set of inputs to keep it fair.
+Sorting Algorithm Race Arena is an interactive Python app that tests the efficiency of five sorting algorithms by putting them head-to-head on the same set of inputs to keep it fair.
 
 The program uses visual bar animations to show the progress of each algorithm. The user can control the array size, animation rate, input pattern, and Quicksort Pivot Choice to see how different conditions change the winner.
 
@@ -22,8 +22,8 @@ The application compares:
 - Allows the user to switch Quicksort Pivot: either the last element(native) or random to eliminate any advantage.
 - A final verdict that names the winner, how far off the slowest was, and a short explanation as to why it won.
 
-## How it works
-Each sorting algorithm in algorithms.py sorts its own copy of the data and logs each step as an event like ("compare", i, j) and ("swap", i, j). This log is played back in app.py, which updates the bars and counts. Since all of the algorithms are played back at the same rate, the race is always fair.
+## How it Works
+Each sorting algorithm in `algorithms.py` sorts its own copy of the data and logs each step as an event like `("compare", i, j)` and `("swap", i, j)`. This log is played back in app.py, which updates the bars and counts. Since all of the algorithms are played back at the same rate, the race is always fair.
 
 ##Project Files
 | Name | Role |
@@ -32,11 +32,52 @@ Each sorting algorithm in algorithms.py sorts its own copy of the data and logs 
 | algorithms.py | The five sorting algorithms and input shapes |
 
 ## Installation
-1. Install Python 3.8 or newer from python.org. Tkinter comes with the standard installer
+1. Install Python 3.8 or newer from python.org. Tkinter comes with the standard installer.
 2. Install the required library (CustomTkinter):
    ```
     pip3 install customtkinter
     ```
     [Windows: pip install customtkinter][Linux: pip3 install customtkinter]
 
-  
+## How to Run 
+1. Download/ clone this repository.
+2. Open the project folder.
+3. Make sure all Python files are in the same directory.
+4. Run this in the terminal.
+   ```
+   python3 app.py
+   ```
+   [Windows: python app.py][Linux: python3 app.py]
+
+## How to Use
+1. Pick any **array size**, **speed**, **input shape**, and [optional] **Quicksort Pivot**.
+2. Press  **▶ race** (or spacebar) and watch em go.
+3. Use **step+1** to advance one step at a time, or **jump to finish** to skip the animation altogether.
+4. When the race ends, read the results table and verdict.
+5. Press **⟳ new array** to try again, or change the input shape and compare the results
+
+Things worth trying:
+- Reversed input with the naive pivot, then switch to the random pivot.
+- Nearly-sorted input: insertion sort becomes very fast.
+- n = 100 on random input to see the O(n²) sorts fall far behind.
+
+## Lessons Learned
+Through this project, I learned more about sorting algorithms and how their performance changes depending on the input type.
+
+I've also learned how to build a GUI in Python using both standard Tkinter and CustomTkinter. One of the more difficult parts was getting the animations to work for the sorting algorithms, while keeping all five running independently.
+
+I learned how to implement events to monitor changes and comparisons, to modify visual representations and show outcomes for each algorithm.
+
+## Opportunities for Improvement
+Some possible improvements for the future:
+- Add more algorithms as options, and then choose which ones you want to race
+- Let users type their own values
+- Add a "prediction" feature so users can pick which algorithm they think would win before the race starts
+- Add sfx
+- A more full-fledged GUI to show a Podium of the top 3 + confetti when the race ends
+
+## Wins
+I am most proud of being able to run five algorithms simultaneously, side-by-side, while having a pleasing, modern GUI to display it
+
+Building a GUI in general was a weakness of mine. The photo editor assignment helped me learn customtkinter well enough to be able to implement a working front end for a much more complex project. I am also proud of the number of customization options, especially input patterns and Quicksort Pivot selection, as they really put me out of my comfort zone. 
+
