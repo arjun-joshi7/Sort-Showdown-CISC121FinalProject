@@ -60,7 +60,7 @@ Each sorting algorithm in `algorithms.py` sorts its own copy of the data and log
 
 ## How to Use
 1. Pick any **array size**, **speed**, **input shape**, and [optional] **Quicksort Pivot**.
-2. Press  **▶ race** (or spacebar) and watch em go.
+2. Press  **▶ race** (or spacebar) and watch them go.
 3. Use **step+1** to advance one step at a time, or **jump to finish** to skip the animation altogether.
 4. When the race ends, read the results table and verdict.
 5. Press **⟳ new array** to try again, or change the input shape and compare the results
