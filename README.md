@@ -1,7 +1,12 @@
 # Sort-Showdown-CISC121-FinalProject-customTkinter
+
+
+https://github.com/user-attachments/assets/078c3881-2eab-4a09-b960-f66537fae526
+
+
 **Sort Showdown** is an interactive Python app that tests the efficiency of five sorting algorithms by putting them head-to-head on the same set of inputs to keep it fair.
 
-The program uses visual bar animations to show the progress of each algorithm. The user can control the array size, animation rate, input pattern, and Quicksort Pivot Choice to see how different conditions change the winner.
+The program uses visual bar animations to show the progress of each algorithm. The user can control the array size, animation rate, input shape, and Quicksort Pivot Choice to see how different conditions change the winner.
 
 ## Algorithms
 The application compares:
@@ -15,7 +20,7 @@ The application compares:
 - Visualizes 5 algorithms simultaneously
 - Progress bars for each algorithm
 - Live animations: blue bars are being *compared*, orange bars are being *changed*
-- Displays comparisons, changes, and total steps for each algorithm in a Results Table
+- Displays comparisons, changes, and total steps for each algorithm in a results table
 - Array size slider from 8 to 100
 - Speed slider from 1 to 60 steps per frame
 - Includes five input shapes: random, nearly-sorted, reversed, and many duplicates.
