@@ -1,7 +1,11 @@
 # Sort-Showdown-CISC121-FinalProject-customTkinter
 
 
-https://github.com/user-attachments/assets/078c3881-2eab-4a09-b960-f66537fae526
+
+
+https://github.com/user-attachments/assets/ac4d2988-8b33-499d-bc61-3e4dfed24c8d
+
+
 
 
 **Sort Showdown** is an interactive Python app that tests the efficiency of five sorting algorithms by putting them head-to-head on the same set of inputs to keep it fair.
