@@ -19,7 +19,7 @@ TEXT = "#2b2b2b"
 MUTED = "#7a7468"
 ACCENT = "#4D55CC"
 ACCENT_DARK = "#211C84"     # hover colour for accent things
-HOVER = "#E5E4F7"           # hover colour for unselected pills
+HOVER = "#E5E4F7"        # hover colour for unselected pills
 BAR = "#5a554b"
 COMPARING = "#3b6fd4"
 CHANGING = "#e0702b"
@@ -114,14 +114,14 @@ def make_lane(parent, name):
 
 def load_lane(lane, data, pivot_mode):
     lane["events"] = run_sort(lane["name"], data, pivot_mode)
-    lane["pos"] = 0                      # next event to replay
+    lane["pos"] = 0                # next event to replay
     lane["display"] = list(data)
     lane["comparisons"] = 0
     lane["changes"] = 0
     lane["finished"] = False
     lane["winner"] = False
     lane["medal"] = ""
-    lane["marks"] = {}                   # position -> highlight colour
+    lane["marks"] = {}        # position -> highlight colour
     lane["low"] = min(data)
     lane["high"] = max(data)
     lane["bar_w"] = CANVAS_W / len(data)
@@ -189,7 +189,7 @@ def draw_lane(lane):
                               x0 + lane["bar_w"] - gap, CANVAS_H)
         lane["canvas"].itemconfig(lane["rects"][k], fill=color)
 
-    # update the progress bar (CTkProgressBar.set takes a number from 0 to 1)
+    # update the progress bar (note: CTkProgressBar.set takes a number from 0 to 1)
     if lane["finished"]:
         fraction = 1
     elif lane["events"]:
@@ -211,7 +211,7 @@ def draw_lane(lane):
 
 
 
-# buttons n sliders
+#buttons n sliders
 def style_pill(pill, selected):
     if selected:
         pill.configure(fg_color=ACCENT, hover_color=ACCENT_DARK,
@@ -279,7 +279,7 @@ def make_slider(parent, label, variable, low, high, low_hint, high_hint,
 
 
 
-# layout
+#layout
 def build_lanes():
     card = ctk.CTkFrame(page, fg_color=CARD, border_color=BORDER,
                         border_width=1, corner_radius=12)
@@ -289,7 +289,7 @@ def build_lanes():
     for col in range(6):                 # 6 equal columns; each lane uses 2
         grid.grid_columnconfigure(col, uniform="v", weight=1)
 
-    positions = [(0, 0), (0, 2), (0, 4), (1, 1), (1, 3)]   # (row, column)
+    positions = [(0, 0), (0, 2), (0, 4), (1, 1), (1, 3)]   #(row, column)
     for k in range(len(NAMES)):
         lane = make_lane(grid, NAMES[k])
         row, col = positions[k]
@@ -397,7 +397,7 @@ def build_verdict():
 
 
 
-# make a new list of numbers
+#make a new list of numbers
 def size_changed(value):
     #stop it from rebuilding every time the slider moves
     if state["size_job"] is not None:
@@ -412,7 +412,7 @@ def new_data():
 
 
 
-# running the race
+#running the race
 def all_finished():
     for lane in lanes:
         if not lane["finished"]:
@@ -535,7 +535,7 @@ def finish():
     previous = None
     for index in range(len(ranked)):
         lane = ranked[index]
-        if lane_steps(lane) != previous:       # ties share a place
+        if lane_steps(lane) != previous:       #ties share a place
             place = index + 1
             previous = lane_steps(lane)
         lane["medal"] = MEDALS[place - 1]
@@ -566,7 +566,7 @@ def make_verdict(ranked):
     return head + " " + PATTERN_NOTES[pattern_var.get()]
 
 
-# main
+#main
 build_lanes()
 build_legend()
 build_controls()
